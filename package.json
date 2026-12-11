@@ -9,22 +9,22 @@
         "preview": "vite preview"
     },
     "dependencies": {
-        "mapbox-gl": "^3.30.0",
-        "vue": "^3.5.42"
+        "mapbox-gl": "^3.36.1",
+        "vue": "^3.5.47"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@stylistic/eslint-plugin": "^5.10.0",
-        "@vitejs/plugin-vue": "^6.0.8",
-        "eslint": "^10.10.0",
-        "eslint-plugin-vue": "^10.11.0",
-        "globals": "^17.12.0",
-        "stylelint": "^17.15.0",
-        "stylelint-config-standard": "^40.0.0",
-        "vite": "^8.3.0"
+        "@stylistic/eslint-plugin": "^6.0.1",
+        "@vitejs/plugin-vue": "^6.1.1",
+        "eslint": "^10.16.0",
+        "eslint-plugin-vue": "^10.13.0",
+        "globals": "^17.15.0",
+        "stylelint": "^18.2.0",
+        "stylelint-config-standard": "^41.1.0",
+        "vite": "^8.4.1"
     },
     "engines": {
-        "node": "24.21.0",
-        "npm": "11.19.0"
+        "node": "26.14.0",
+        "npm": "11.21.3"
     }
 }
